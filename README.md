@@ -32,7 +32,7 @@ the caller's bearer token and rely on database row-level security.
 All `/api/leads` endpoints require:
 
 ```http
-Authorization: Bearer <supabase-access-token>
+x-api-key: <your-custom-api-key>
 ```
 
 Obtain the token through your application's Supabase Auth sign-in flow.
